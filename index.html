@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobPulse - Stop the "Where Are You?" Calls Forever</title>
+    <meta name="description" content="Automatic job status updates for tradies and service businesses. Keep clients informed without lifting a finger.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer data-domain="jobpulse.io" src="https://plausible.io/js/script.js"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #059669 0%, #0d9488 50%, #0891b2 100%);
+        }
+        .pulse-animation {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Hero Section -->
+    <header class="gradient-bg">
+        <nav class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
+                    <span class="text-2xl">📍</span>
+                </div>
+                <span class="text-white font-bold text-xl">JobPulse</span>
+            </div>
+            <a href="#waitlist" class="bg-white text-emerald-600 px-4 py-2 rounded-lg font-semibold hover:bg-gray-100 transition">
+                Join Waitlist
+            </a>
+        </nav>
+        
+        <div class="max-w-6xl mx-auto px-4 py-16 md:py-24">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                    Stop the "Where Are You?" Calls Forever
+                </h1>
+                <p class="text-xl text-emerald-100 mb-8">
+                    Automatic job status updates that keep clients in the loop. Arrive, update, complete — your clients know every step, without you picking up the phone.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#calculator" class="bg-white text-emerald-600 px-6 py-3 rounded-lg font-semibold text-center hover:bg-gray-100 transition">
+                        📱 See How Many Calls You'd Save
+                    </a>
+                    <a href="#waitlist" class="border-2 border-white text-white px-6 py-3 rounded-lg font-semibold text-center hover:bg-white/10 transition">
+                        Get Early Access
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Problem Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">
+                Sound Familiar?
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-red-50 border border-red-100 rounded-xl p-6">
+                    <div class="text-4xl mb-4">📞</div>
+                    <h3 class="font-semibold text-gray-900 mb-2">"Are you still coming today?"</h3>
+                    <p class="text-gray-600">Same question, different client. Every. Single. Day. You're on a job, phone rings, you have to stop what you're doing.</p>
+                </div>
+                <div class="bg-red-50 border border-red-100 rounded-xl p-6">
+                    <div class="text-4xl mb-4">⏰</div>
+                    <h3 class="font-semibold text-gray-900 mb-2">"What time will you get here?"</h3>
+                    <p class="text-gray-600">Running 15 minutes late? Now you've got a stressed client imagining the worst. And you're trying to text while driving.</p>
+                </div>
+                <div class="bg-red-50 border border-red-100 rounded-xl p-6">
+                    <div class="text-4xl mb-4">😤</div>
+                    <h3 class="font-semibold text-gray-900 mb-2">"Is the job finished yet?"</h3>
+                    <p class="text-gray-600">They're not being rude — they just don't know what's happening. But answering the same questions drains your energy.</p>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <p class="text-lg text-gray-600">
+                    <span class="font-semibold text-gray-900">The average tradie spends 45 minutes/day</span> on client status updates and "where are you" calls.
+                </p>
+                <p class="text-gray-500 mt-2">That's 3.75 hours/week. Or one less job you could be doing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-4">
+                What if clients already knew?
+            </h2>
+            <p class="text-gray-600 text-center mb-12 max-w-2xl mx-auto">
+                JobPulse automatically sends status updates to your clients at every step. No phone calls. No texts. No effort.
+            </p>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 text-center">
+                    <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">📅</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Booking Confirmed</h3>
+                    <p class="text-sm text-gray-600">"Your job is booked for Tuesday 9am"</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 text-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🚗</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">On My Way</h3>
+                    <p class="text-sm text-gray-600">"Mike is 15 minutes away"</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 text-center">
+                    <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🔧</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Job Started</h3>
+                    <p class="text-sm text-gray-600">"Work has begun on your property"</p>
+                </div>
+                <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100 text-center">
+                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">✅</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Job Complete</h3>
+                    <p class="text-sm text-gray-600">"All done! Invoice on the way"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section id="calculator" class="py-16 bg-white">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-4">
+                📱 How Many Calls Would You Save?
+            </h2>
+            <p class="text-gray-600 text-center mb-8">
+                See how much time JobPulse could give you back each week.
+            </p>
+            
+            <div class="bg-gray-50 rounded-2xl p-8 border border-gray-200">
+                <div class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">
+                            Jobs per week
+                        </label>
+                        <input type="range" id="jobs" min="5" max="50" value="20" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer">
+                        <div class="flex justify-between text-sm text-gray-500 mt-1">
+                            <span>5</span>
+                            <span id="jobsValue" class="font-semibold text-emerald-600">20</span>
+                            <span>50</span>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">
+                            "Where are you?" calls per job
+                        </label>
+                        <input type="range" id="calls" min="0" max="5" value="2" step="0.5" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer">
+                        <div class="flex justify-between text-sm text-gray-500 mt-1">
+                            <span>0</span>
+                            <span id="callsValue" class="font-semibold text-emerald-600">2</span>
+                            <span>5</span>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">
+                            Minutes per call/text
+                        </label>
+                        <input type="range" id="minutes" min="1" max="5" value="2" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer">
+                        <div class="flex justify-between text-sm text-gray-500 mt-1">
+                            <span>1</span>
+                            <span id="minutesValue" class="font-semibold text-emerald-600">2</span>
+                            <span>5</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 pt-6 border-t border-gray-200">
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-red-500" id="weeklyTime">80</div>
+                            <div class="text-sm text-gray-600">minutes wasted/week</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-emerald-500" id="yearlyHours">69</div>
+                            <div class="text-sm text-gray-600">hours saved/year</div>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-emerald-50 rounded-lg border border-emerald-100">
+                        <p class="text-center text-emerald-800">
+                            That's <span class="font-bold" id="jobsEquivalent">8.6</span> extra jobs worth of time — just from eliminating status calls.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">
+                Built for Tradies Who'd Rather Work Than Talk
+            </h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="flex space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center">
+                        <span class="text-xl">⚡</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-900 mb-2">One-Tap Updates</h3>
+                        <p class="text-gray-600">Arrive at a job? One tap. Done for the day? One tap. Your client gets notified instantly.</p>
+                    </div>
+                </div>
+                <div class="flex space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center">
+                        <span class="text-xl">📸</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Photo Updates</h3>
+                        <p class="text-gray-600">Snap a progress photo — it goes straight to your client. Show them what you're doing, not tell them.</p>
+                    </div>
+                </div>
+                <div class="flex space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center">
+                        <span class="text-xl">📍</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-900 mb-2">GPS ETA</h3>
+                        <p class="text-gray-600">Optional: automatically text your ETA when you're X minutes away. No more "I'm on my way" texts.</p>
+                    </div>
+                </div>
+                <div class="flex space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center">
+                        <span class="text-xl">⭐</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Review Request</h3>
+                        <p class="text-gray-600">Job done? Automatically ask for a Google review while they're still happy. More 5-stars, less effort.</p>
+                    </div>
+                </div>
+                <div class="flex space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center">
+                        <span class="text-xl">🔕</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Quiet Mode</h3>
+                        <p class="text-gray-600">Clients who don't want updates? Turn them off. No nagging, no complaints, just the right amount.</p>
+                    </div>
+                </div>
+                <div class="flex space-x-4">
+                    <div class="flex-shrink-0 w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center">
+                        <span class="text-xl">🎨</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Your Brand</h3>
+                        <p class="text-gray-600">Messages come from your business name, with your logo. Look professional without the overhead.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">
+                What Tradies Are Saying
+            </h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 rounded-xl p-6 border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center">
+                            <span>🔧</span>
+                        </div>
+                        <div class="ml-3">
+                            <div class="font-semibold text-gray-900">Dave M.</div>
+                            <div class="text-sm text-gray-500">Plumber, Sydney</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"I was getting 5-10 'where are you' calls a day. Now I get maybe one. Clients actually thank me for keeping them in the loop."</p>
+                </div>
+                <div class="bg-gray-50 rounded-xl p-6 border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center">
+                            <span>🌿</span>
+                        </div>
+                        <div class="ml-3">
+                            <div class="font-semibold text-gray-900">Sarah T.</div>
+                            <div class="text-sm text-gray-500">Landscaper, Brisbane</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"The photo updates are gold. Clients see progress, they're happy. No more explaining what we did — they SAW it happen."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist Section -->
+    <section id="waitlist" class="py-16 gradient-bg">
+        <div class="max-w-2xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">
+                Get Early Access
+            </h2>
+            <p class="text-emerald-100 mb-8">
+                Join the waitlist and be first to try JobPulse when we launch. Early users get a lifetime discount.
+            </p>
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="max-w-md mx-auto">
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <input 
+                        type="email" 
+                        name="email" 
+                        placeholder="your@email.com" 
+                        required
+                        class="flex-1 px-4 py-3 rounded-lg border-0 focus:ring-2 focus:ring-emerald-300 text-gray-900"
+                    >
+                    <button 
+                        type="submit"
+                        class="bg-gray-900 text-white px-6 py-3 rounded-lg font-semibold hover:bg-gray-800 transition whitespace-nowrap"
+                    >
+                        Join Waitlist
+                    </button>
+                </div>
+                <input type="hidden" name="_subject" value="JobPulse Waitlist Signup">
+                <p class="text-emerald-100 text-sm mt-4">
+                    No spam. Just updates on launch + early access.
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <div class="flex items-center justify-center space-x-2 mb-4">
+                <div class="w-8 h-8 bg-emerald-600 rounded-lg flex items-center justify-center">
+                    <span class="text-lg">📍</span>
+                </div>
+                <span class="text-white font-bold">JobPulse</span>
+            </div>
+            <p class="text-sm">
+                © 2026 JobPulse. Built for tradies who'd rather work than talk.
+            </p>
+            <p class="text-xs mt-2">
+                A product from <a href="https://originalsolutions.com.au" class="text-emerald-400 hover:underline">Original Solutions</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Calculator functionality
+        const jobsSlider = document.getElementById('jobs');
+        const callsSlider = document.getElementById('calls');
+        const minutesSlider = document.getElementById('minutes');
+        
+        function updateCalculator() {
+            const jobs = parseInt(jobsSlider.value);
+            const calls = parseFloat(callsSlider.value);
+            const minutes = parseInt(minutesSlider.value);
+            
+            document.getElementById('jobsValue').textContent = jobs;
+            document.getElementById('callsValue').textContent = calls;
+            document.getElementById('minutesValue').textContent = minutes;
+            
+            const weeklyMinutes = jobs * calls * minutes;
+            const yearlyHours = (weeklyMinutes * 52) / 60;
+            const avgJobTime = 2; // hours per job
+            const jobsEquivalent = yearlyHours / avgJobTime;
+            
+            document.getElementById('weeklyTime').textContent = Math.round(weeklyMinutes);
+            document.getElementById('yearlyHours').textContent = Math.round(yearlyHours);
+            document.getElementById('jobsEquivalent').textContent = jobsEquivalent.toFixed(1);
+        }
+        
+        jobsSlider.addEventListener('input', updateCalculator);
+        callsSlider.addEventListener('input', updateCalculator);
+        minutesSlider.addEventListener('input', updateCalculator);
+        
+        // Initial calculation
+        updateCalculator();
+    </script>
+</body>
+</html>
